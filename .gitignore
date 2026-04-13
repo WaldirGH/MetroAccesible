@@ -1,0 +1,41 @@
+# 🔹 Android / Gradle
+.gradle/
+build/
+**/build/
+
+# 🔹 Archivos locales (NO subir)
+local.properties
+
+# 🔹 Android Studio
+.idea/
+*.iml
+
+# 🔹 Archivos específicos de .idea (por si acaso)
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+
+# 🔹 Sistema operativo
+.DS_Store
+Thumbs.db
+
+# 🔹 Capturas
+captures/
+
+# 🔹 NDK / C++
+.externalNativeBuild/
+.cxx/
+
+# 🔹 Logs
+*.log
+
+# 🔹 APKs generados (opcional)
+*.apk
+
+# 🔹 Kotlin / temporales
+*.kotlin_module
+*.tmp
+*.bak

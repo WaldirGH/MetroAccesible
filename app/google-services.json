@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "866354305854",
+    "project_id": "metroaccesible-7884b",
+    "storage_bucket": "metroaccesible-7884b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:866354305854:android:31a5a5047abf9653b02a6f",
+        "android_client_info": {
+          "package_name": "com.example.metroaccesible"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "866354305854-4ijhqg6f7u692leqs6lid1orajkutje6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.metroaccesible",
+            "certificate_hash": "07f3aa0b03cd27be740bf88d0d84eef947c3c14b"
+          }
+        },
+        {
+          "client_id": "866354305854-p3htsc936asljvd2di635r97rja8fldm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5hEpxAEvurMfC_1Q-O0Pk011g6hWuz9I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "866354305854-p3htsc936asljvd2di635r97rja8fldm.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
